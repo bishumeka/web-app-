@@ -1,2 +1,2 @@
 # web-app-
-a omnichannel web app for cosomtics shop.
+a E-commerce web app for cosomtics shop.
